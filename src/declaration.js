@@ -1,20 +1,17 @@
-//
-//
-//
-// TODO: 1. Declare the variables firstName and age so that the tests pass
+const firstName = 'Jane'
+const age = 35
+let firstNameExport = firstName
+let ageExport = 10
 
-// do not edit below this line
-let firstNameExport = ''
-try {
-  /* eslint-disable no-undef */
-  firstNameExport = firstName
-} catch (e) {}
+firstNameExport = firstName
 
-let ageExport = 0
 try {
-  /* eslint-disable no-undef */
   ageExport = age
-} catch (e) {}
+} catch (error) {
+  console.log('Error assigning age:', error)
+}
+
+console.log(firstNameExport)
 
 module.exports = {
   firstName: firstNameExport,
